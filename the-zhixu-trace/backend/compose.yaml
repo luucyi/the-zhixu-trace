@@ -1,0 +1,92 @@
+name: aistool-backend-env
+
+x-app: &app
+  image: aistool-backend:dev
+  platform: linux/amd64
+  pull_policy: never
+  init: true
+  working_dir: /workspace
+  environment:
+    TRACE_DB_PASSWORD: ${TRACE_DB_PASSWORD:-trace-local}
+    TRACE_REDIS_URL: redis://redis:6379/0
+    TRACE_SECURE_COOKIE: ${TRACE_SECURE_COOKIE:-false}
+    TRACE_ORIGINS: ${TRACE_ORIGINS:-http://127.0.0.1:5173,http://localhost:5173}
+    TRACE_OLLAMA_URL: ${TRACE_OLLAMA_URL:-}
+    TRACE_EMBEDDING_MODEL: ${TRACE_EMBEDDING_MODEL:-}
+    TRACE_CHAT_MODEL: ${TRACE_CHAT_MODEL:-}
+    TRACE_UPLOAD_MB: ${TRACE_UPLOAD_MB:-25}
+    TRACE_MAX_PAGES: ${TRACE_MAX_PAGES:-300}
+    TRACE_DAILY_MODEL_CALLS: ${TRACE_DAILY_MODEL_CALLS:-300}
+  volumes:
+    - .:/workspace
+    - files:/var/lib/trace
+
+x-ready: &ready
+  migrate: {condition: service_completed_successfully}
+  redis: {condition: service_healthy}
+
+services:
+  db:
+    restart: unless-stopped
+    image: pgvector/pgvector:pg17-bookworm@sha256:b513c48566e4777cd3370451400000c78eda6a08131d68f4c31d4a76f27bd8fd
+    environment:
+      POSTGRES_DB: trace
+      POSTGRES_USER: trace
+      POSTGRES_PASSWORD: ${TRACE_DB_PASSWORD:-trace-local}
+    volumes:
+      - database:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "trace", "-d", "trace"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+  redis:
+    image: redis:7-alpine@sha256:7f7d30b7fdd09467bac58198a1f166dd69789d348d4fe859cccb20e0cf287fbe
+    restart: unless-stopped
+    command: ["redis-server", "--appendonly", "yes"]
+    volumes:
+      - queue:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+  migrate:
+    <<: *app
+    depends_on:
+      db: {condition: service_healthy}
+    command: ["alembic", "upgrade", "head"]
+
+  backend:
+    <<: *app
+    restart: unless-stopped
+    build: {context: ., dockerfile: Dockerfile, target: development}
+    depends_on: *ready
+    ports:
+      - "127.0.0.1:${TRACE_API_PORT:-8000}:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health/ready', timeout=3)"]
+      interval: 5s
+      timeout: 4s
+      retries: 20
+
+  worker:
+    <<: *app
+    restart: unless-stopped
+    depends_on: *ready
+    command: ["celery", "-A", "app.worker:celery", "worker", "--loglevel=INFO", "--concurrency=2"]
+    mem_limit: 1g
+    cpus: 2
+
+  dispatcher:
+    <<: *app
+    restart: unless-stopped
+    depends_on: *ready
+    command: ["python", "-m", "app.dispatcher"]
+
+volumes:
+  database:
+  files:
+  queue:

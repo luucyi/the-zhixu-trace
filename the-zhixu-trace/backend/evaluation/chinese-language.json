@@ -1,0 +1,908 @@
+{
+  "source": "Chinese Language Stack Exchange. Accepted answer texts converted from HTML. Question titles retained.",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "documents": [
+    {
+      "id": "39654",
+      "text": "These terms were devised in the late 20th century analysis of Classical Japanese, originally, for the difference between -(さ)す (glossed as externally instigated) and -(ら)る (glossed as internally instigated). This exoactive vs endoactive reflects 18th century Japanese use of 他動詞 vs 自動詞 (tadoushi vs jidoushi).\r\n\nIn more traditional Western-orientated linguistic parlance, this is equivalent to transitive vs intransitive; in Modern Japanese, this is how it is presented to students. E.g. 散る (ちる) chiru vs 散らす (ちらす) chirasu. However, there are pairs even in Modern Japanese which definitely do not fit this description, e.g.\r\n\n\n部屋を出る (へやをでる)\r\n\nheya (w)o deru\r\n\nto go out of / leave the room\r\n\n\r\n\n... where there is an explicit object, but the verb is endoactive (with る), yet transitive. Contrast this with:\r\n\n\n結果を出す (けっかをだす)\r\n\nkekka (w)o dasu\r\n\nto yield / come out with results\r\n\n\r\n\n... where there is an explicit object, the verb is still transitive, but exoactive (with す). There is also a school that calls them causative vs inchoative pairs.\r\n\nHowever, on application to Chinese, endoactive vs exoactive was used for directional transitive verbs, e.g.:\r\n\n\n\"buy\" 買 mǎi vs \"sell\" 賣 mài\r\n\n\"buy grain\" 糴 dí vs \"sell grain\" 糶 tì\r\n\n\"hear/smell\" 聞 wén vs \"ask\" 問 wèn\r\n\n\r\n\n... and a wide range of pairs that fit a similar semantic alternation. This regular(ish) association of exoactive = Middle Chinese 去聲 (departing tone) implies some sort of regular morphology in Old Chinese, which is believed to be a final *-s suffix, which later (in the Han?) became *-h and ended up in departing tone.\r\n\nSchuessler expands on this endoactive/exoactive distinction with the endopassive/exopassive one, as well as providing a simplex (neither -active nor -passive) version, and associates them with different proposed derivational phonology by their outcomes in Middle Chinese. Some of the above examples were reallocated.\r\n\nThis tonal difference is what accounts for 取 vs 娶, which in Middle Chinese have rising and departing tones. This distinction is preserved in (colloquial) Min but lost in Mandarin and (most of) Cantonese. However, if \"take\" is the endoactive (internally motivated) direction, then how is \"to take as a wife\" an exoactive (externally motivated) one? That's the semantic leap that Schuessler has to make, and provides an explanation for:\r\n\n\nHowever, the key was apparently the person as indir. object.",
+      "url": "https://chinese.stackexchange.com/a/39654",
+      "author": "Michaelyus",
+      "author_url": "https://chinese.stackexchange.com/users/484/michaelyus",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "40175",
+      "text": "Yes, there is a slight difference (although it appears there's no complete consensus on this).\r\n\nA classifier, in linguistics (not just in Mandarin), is a word or morpheme used to express that a countable noun belongs to a semantic class. Here \"semantic class\" means a category of referents with some common traits; if we think about how classifiers work in Chinese, this is easy to understand.\r\n\nFor example, the classifier 条 is used for long, narrow and flexible objects. So when we say:\r\n\n\n一条鱼\r\n\n\r\n\nwe are implying that the fish belongs to a class of things that, more or less, share the same properties: long, narrow and flexible. That is the semantic class, and that's why the classifier is called classifier.\r\n\nTherefore, by using a different classifier, we offer a different classification of that object. When we say:\r\n\n\n一群鱼\r\n\n\r\n\nwe are conveying that fish belongs to the category, or class, of things that go in \"groups\" (in \"schools\" actually!!!).\r\n\nNow, English does have measure words: these are mostly nouns with their own meaning that work as units of measurement for mass nouns, which are not countable. They come in the form a something of <noun>. Let's consider the word water. In English we can't count it (\"one water\", \"two waters\"). So when we need to quantify a certain amount of water, we have to use a word that describes a precise unit of measurement, for example:\r\n\n\na drop of water\r\n\na liter of water\r\n\nan ocean of water\r\n\n\r\n\n \nThis definition of measure words works in Chinese too. The difference being that in Chinese there are classifiers proper and measure words. So what's actually the difference?\r\n\n\nClassifiers are not standalone words, they don't have meaning on their own; and as in English, they still can't accompany mass nouns (consider 两个水 vs 两升水)\r\n\n\r\n\nMeasure words are words with a precise meaning, which can also work as units of measurement; and they can accompany mass nouns.\r\n\n\r\n\n\nHer and Hsieh, On the Semantic Distinction between Classifiers and\nMeasure Words in Chinese propose also the following definitions, based on tests to appraise whether a certain counter word is a classifier or a measure word:\r\n\n\nClassifiers classify or categorize nouns by highlighting some salient or inherent properties of the noun and thus contribute no additional meaning.\r\n\nMeasure words, on the other hand, play a substantive role in denoting the quantity of the entity named by the noun.\r\n\n\r\n\nSo, saying 一条鱼 does not add new information to what we already know about a fish. A fish is inherently a long and flexible object (mostly; an inflated puffer fish maybe is not \"long\"). Hence, 条 is a classifier proper. Whereas saying 一箱鱼 does add new information, we are saying that the fish comes in crates, where fish, in itself, doesn't inherently come in crates. Hence, in this example 箱 is a measure word.\r\n\nIn conclusion, classifiers proper stress the existence of an essential feature of the counted noun, whereas measure words stress a transient, not inherent (accidental) numerical feature.",
+      "url": "https://chinese.stackexchange.com/a/40175",
+      "author": "blackgreen",
+      "author_url": "https://chinese.stackexchange.com/users/12003/blackgreen",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "40590",
+      "text": "From San Duanmu, The Phonology of Standard Chinese:\r\n\n\nWhile Middle Chinese (about AD 600) had over 3,000 syllables (including tonal\ndistinctions), modern Standard Chinese (SC) has just over 1,300. Thus, over a period of 1,500 years, Chinese lost more than half of its syllables. Moreover, the syllable inventory of modern Chinese continues to shrink. In addition, about 200 of the 1,300 syllables in SC are now rarely used. From a functional point of view, what is happening in Chinese is quite counter-intuitive and mysterious: why is it that the high homophone density has not prevented syllable loss in SC or at least slowed it down? I suggest that there are two parts to the answer. In the first place, most lexical ambiguities are clarified by context. For example,\nalthough sun and son are homophones in English, there is hardly any context\nin which they would cause ambiguity. Therefore, homophone density\nrarely impedes how people speak. Secondly, paradoxically, high homophone\ndensity may in fact speed up syllable loss. Studies on frequency effects show that frequent words are more likely to undergo reduction than infrequent words (Bybee 2001). Because Chinese has fewer syllables than\nEnglish, Chinese syllables are used more frequently, and so they are more\nlikely to undergo reduction and loss of contrasts.\r\n\n\r\n\nOn the other side, the reason why there are so many homophone words in Mandarin is that it is a monosyllabic morpheme language, which means that every syllable corresponds to a character with a meaning—a word. Other languages like Japanese, might have a smaller number of different syllables but also less homophone words, as they do not require each syllable to be a word.",
+      "url": "https://chinese.stackexchange.com/a/40590",
+      "author": "Puco4",
+      "author_url": "https://chinese.stackexchange.com/users/25265/puco4",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "34022",
+      "text": "吗\n吗 is pretty much like a question mark (?).\r\n\n\n你吃午餐了 -> You had your lunch.\r\n\n你吃午餐了吗 -> You had your lunch?\r\n\n你是中国人 -> You are a Chinese.\r\n\n你是中国人吗 -> Are you a Chinese?\r\n\n\n是不是\nGoogle doesn't has a good translation for it, but it basically means yes(是) or no（不是）, is（是） or isn't（不是）.\r\n\n\n你是中国人 -> You are a Chinese.\r\n\n你不是中国人 -> You aren't a Chinese.\r\n\n你是不是中国人 -> You are a Chinese or you aren't a Chinese -> Are you a Chinese?\r\n\n\nYou are a Chinese or you aren't a Chinese is rather weird in a normal sentence, because this is directly convert from Chinese to English, in fact it is just a question like Are you a Chinese?.\r\n\nAdditional reading\n否 = 不是\nUpdate on 08-August-2021:\nBelow is wrong because 是不是 can be followed by nominal but 是否 cannot. Thank @GiuseppeRomanazzi for providing the reference.\nInstead of 是不是, one can also use 是否, just replace 不是 by 否.\r\n\n\n你是否中国人？ -> You are a Chinese or you aren't a Chinese -> Are you a Chinese?~",
+      "url": "https://chinese.stackexchange.com/a/34022",
+      "author": "ch33hau",
+      "author_url": "https://chinese.stackexchange.com/users/9312/ch33hau",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "40017",
+      "text": "中国人：你的中文是在哪里学的？\r\n\n我：在北京语言大学学的。\r\n\n\r\n\nWithout other context, this dialogue indicates a normal conversation sequence. '在哪里' just means 'where'.\r\n\nIn some context, 你的中文是在哪里学的？ could be used as a rhetorical question.  The underlying meaning is 你的中文是在哪里学的？ (怎么这么差！)  In English, it could be something like from where have you learned such awful Chinese? In this case, they may not want you to answer it literally. And I guess you don't want to answer it at all.\r\n\nOut of that specific context, 你的中文是在哪里学的？ is just a normal sentence and your answer is a proper one.\r\n\nTo me, 在哪里(where) doesn't mean 怎么(how) in any case. And your Chinese friend might say it out of certain context, in which you should use 怎么 other than 在哪里，otherwise he is plain wrong.\r\n\nEdit:\r\n\nContext is the key here.  你的中文是在哪里学的？could also imply someone's Chinese is very good and they want to know where they have learnt it.  But standing alone, we can't make any assumption about the context.  We should take it literally instead, unless OP can provide more context for analysis.",
+      "url": "https://chinese.stackexchange.com/a/40017",
+      "author": "dan",
+      "author_url": "https://chinese.stackexchange.com/users/17498/dan",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "40737",
+      "text": "I'm not an expert on historical Chinese phonology, but this doesn't seem like an uncharacteristically distant sound evolution compared to other words:\r\n\n           Baxter       (Zhengzhang\n           –Sagart       Shangfang)\nHanzi | Old Chinese | Middle Chinese | Mandarin\n 學   |  *m-kˤruk   |      ɦˠʌk̚      |   xué\n 穴   |  *[ɢ]ʷˤi[t] |      ɦwet̚      |   xué\n 血   |  *m̥ˤik      |      hwet̚      |   xuè\n\r\n\nBetween Late Middle Chinese and Modern Mandarin, the final consonants /p/, /t/, /k/ were dropped. In Mandarin the only consonants a syllable can end on are n or ng.\r\n\n/ɦˠ/ and /ɦw/ - back-of-the-mouth velarized and labialized fricatives, respectively, - likely shifted towards fricatives farther forward in the mouth.",
+      "url": "https://chinese.stackexchange.com/a/40737",
+      "author": "Peter Olson",
+      "author_url": "https://chinese.stackexchange.com/users/9263/peter-olson",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "42359",
+      "text": "There is no \"why\". \"是\" in Chinese does not equal \"be\" in English.  This is just how languages work.\r\n\nIn Chinese, almost anything can follow \"是\". The part after \"是\" is just a description or explanation of the part before \"是\", not an equivalent.\r\n\nSome examples:\r\n\n\n他们回国的日期都定了，老张是明天，老李是后天。\r\n\n我来中国是学习汉语，不是旅游。\r\n\n\r\n\nYou will encounter many more like this in your study of Chinese. Good luck!\r\n\nPS: If you happen to know Japanese, thinking about how the part before and after \"は\" are not equivalent may help you understand (though of course the two languages are very different).\r\n\nEdit: Since this simple answer gets quite a few upvotes, I think I could add a little more content.\r\n\nI find the book 实用现代汉语语法 by 刘月华 et al. a useful book about modern Chinese grammar. Though the book is entirely in Chinese, it is aimed at learners of Chinese as a second language and covers many things that learners often find difficult.\r\n\nThe book devotes a whole section to sentences with \"是\", from page 675 to 689. More than a dozen usages of \"是\" are listed. Some more examples:\r\n\n\n他夏天总是一件T恤。\r\n\n他总是这么一辆破自行车。\r\n\n老王是个慢性子。\r\n\n问：你们俩喜欢什么运动？答：他是足球，我是乒乓球。\r\n\n\r\n\nThe book argues that these sentences may seem \"illogical\" superficially and you can often add some words to the sentence to make it seem more logical (eg. \"老王是个慢性子（的人）\" ), but the changed sentence is often more cumbersome and less succinct. This kind of sentences with \"是\" (是字句) express ideas more vividly and vigorously while using less words, and Chinese love that.",
+      "url": "https://chinese.stackexchange.com/a/42359",
+      "author": "Betty",
+      "author_url": "https://chinese.stackexchange.com/users/617/betty",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "32431",
+      "text": "【方】\r\n\n\r\n\nIs short for 方言.\r\n\n方言 is defined by mdbg as:\r\n\n\ntopolect / dialect\r\n\n\r\n\n\nWhy saggy is considered topolectical or dialectical, though, is beyond me.",
+      "url": "https://chinese.stackexchange.com/a/32431",
+      "author": "Mou某",
+      "author_url": "https://chinese.stackexchange.com/users/4136/mou%e6%9f%90",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "33709",
+      "text": "It is a short word for \"丫头养的\" only used in area around Beijing city，\"丫头\" means slave girl or young girl servant. \"养的\" means feed by. \r\n\n\nThis is bad language saying somebody's mother is young girl servant, some kind of \"son of bitch\". However this talking is generalized nowadays, \"你丫...\" is more compare to \"You fucking ...\"(你他妈的...)",
+      "url": "https://chinese.stackexchange.com/a/33709",
+      "author": "jean",
+      "author_url": "https://chinese.stackexchange.com/users/21844/jean",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "36543",
+      "text": "We can obtain the entries in CC-EDICT using the command awk '$1 ~ /^[0-9a-zA-Z]/ { print }' cedict_ts.u8.  The following is the results (CC-EDICT timstamp 2020-01-03T04:26:45Z).\r\n\n\nIt follows the format [traditional Chinese] [simplified Chinese] [pinyin] [definition].  \r\n\n\n21三體綜合症 21三体综合症 [er4 shi2 yi1 san1 ti3 zong1 he2 zheng4] /trisomy/Down's syndrome/\n3C 3C [san1 C] /abbr. for computers, communications, and consumer electronics/China Compulsory Certificate (CCC)/\n3P 3P [san1 P] /(slang) threesome/\n3Q 3Q [san1 Q] /(Internet slang) thank you (loanword)/\n502膠 502胶 [wu3 ling2 er4 jiao1] /cyanoacrylate glue/\n88 88 [ba1 ba1] /(Internet slang) bye-bye (alternative for 拜拜[bai2 bai2])/\n996 996 [jiu3 jiu3 liu4] /9am-9pm, six days a week (work schedule)/\nA A [A] /(slang) (Tw) to steal/\nAA制 AA制 [A A zhi4] /to split the bill/to go Dutch/\nAB制 AB制 [A B zhi4] /to split the bill (where the male counterpart foots the larger portion of the sum)/(theater) a system where two actors take turns in acting the main role, with one actor replacing the other if either is unavailable/\nACG ACG [A C G] /acronym for \"anime, comics and games\"/\nA咖 A咖 [A ka1] /class \"A\"/top grade/\nA圈兒 A圈儿 [A quan1 r5] /at symbol, @/\nA片 A片 [A pian4] /adult movie/pornography/\nA菜 A菜 [A cai4] /(Tw) lettuce (from Taiwanese 萵仔菜, POJ pr. [e-á-tshài])/\nA貨 A货 [A huo4] /good-quality fake/\nB B [bi1] /euphemistic variant of 屄[bi1]/\nBP機 BP机 [B P ji1] /beeper (loanword)/pager/\nB型超聲 B型超声 [B xing2 chao1 sheng1] /type-B ultrasound/\nB超 B超 [B chao1] /B-mode ultrasonography/prenatal ultrasound scan/abbr. for B型超聲|B型超声[B xing2 chao1 sheng1]/\nCP CP [C P] /an imagined romantic relationship between two characters in fiction (or in real life) that one wishes for or fantasizes about (abbr. of \"coupling\")/\nCP值 CP值 [C P zhi2] /cost-performance ratio (Tw)/\nC位 C位 [C wei4] /(neologism, c. 2015) (coll.) most prominent position (e.g. in a group photo of entertainers) (loanword from \"carry\" or \"center\" or \"core\")/\nC盤 C盘 [C pan2] /C drive or default startup drive (computing)/\nC羅 C罗 [C Luo2] /nickname of Portuguese soccer player Cristiano Ronaldo/\nDNA鑒定 DNA鉴定 [D N A jian4 ding4] /DNA test/DNA testing/\nE仔 E仔 [E zai3] /MDMA (C11H15NO2)/\nG友 G友 [G you3] /see 基友[ji1 you3]/\nG弦褲 G弦裤 [G xian2 ku4] /G-string/\nG點 G点 [G dian3] /G-spot/\nH橋 H桥 [H qiao2] /H bridge (electronics)/\nK人 K人 [K ren2] /(slang) to hit sb/to beat sb/\nK仔 K仔 [K zai3] /ketamine (slang)/\nK他命 K他命 [k ta1 ming4] /ketamine (C13H16ClNO) (slang)/\nK房 K房 [K fang2] /(slang) KTV/KTV room/\nK書 K书 [K shu1] /to cram (Taiwan, from Taiwanese khè su 齧書, lit. to gnaw a book)/to study/see also 啃書|啃书[ken3 shu1]/\nK歌 K歌 [K ge1] /karaoke (slang)/\nK粉 K粉 [K fen3] /ketamine (slang)/\nK線 K线 [K xian4] /candlestick (in a candlestick chart)/\nK線圖 K线图 [K xian4 tu2] /candlestick chart/\nK金 K金 [K jin1] /see 開金|开金[kai1 jin1]/\nL照 L照 [L zhao4] /nude picture (from 裸照[luo3 zhao4])/\nMV MV [M V] /desirability as a partner (abbr. for \"mate value\")/music video/\nM巾 M巾 [M jin1] /(coll.) menstrual pad/\nN久 N久 [N jiu3] /a very long time (etymology: in mathematics, n represents an arbitrarily large number)/\nN擋 N挡 [N dang3] /neutral (gear)/\nOK繃 OK绷 [O K beng1] /band-aid (Tw)/\nOK鏡 OK镜 [O K Jing4] /OK Lens, orthokeratology contact lens that helps reshape the cornea in order to eliminate nearsightedness or myopia/\nOS OS [O S] /(in a soap opera or movie) voice-over that makes a character's unspoken thoughts audible to the audience/\nO型腿 O型腿 [O xing2 tui3] /bow legs/bow-leggedness/\nP P [P] /(slang) femme (lesbian stereotype)/to photoshop/\nPK PK [P K] /(slang) to take on/to challenge/to go head to head/showdown/comparison/\nPO PO [pou1] /(Tw) (Internet slang) to post (online)/\nPO文 PO文 [po1 wen2] /(Internet slang) to post a message/\nPU PU [P U] /the degree of suspicion that a woman might be unfaithful to her husband (abbr. for \"paternity uncertainty\")/\nP圖 P图 [P tu2] /(Internet slang) to photoshop a picture/photoshopped picture/\nP擋 P挡 [P dang3] /park (gear)/program mode (on a digital camera)/\nP民 P民 [P min2] /(slang) shitizen/commoner/hoi polloi/\nQ Q [Q] /cute (loanword)/(of food) having a pleasant chewiness (like mochi, tapioca pearls, taro balls etc – foods with a springy or gel-like mouthfeel)/(loanword) to cue sb/\nQR扣 QR扣 [Q R kou4] /(Tw) (loanword) QR code/\nQ勁 Q劲 [Q jin4] /springy mouthfeel/\nQ彈 Q弹 [Q tan2] /(of a food's mouthfeel) springy/firm/al dente/\nT T [T] /(slang) butch (lesbian stereotype)/\nTA TA [ta1] /he or she/\nTF卡 TF卡 [T F ka3] /microSD card/\nTony Tony [t o n y] /(slang) hairdresser/\nTony老師 Tony老师 [t o n y lao3 shi1] /(slang) hairdresser/\nT台 T台 [T tai2] /runway (for a fashion show etc)/catwalk/\nT型台 T型台 [T xing2 tai2] /runway (for a fashion show etc)/catwalk/\nT字帳 T字帐 [T zi4 zhang4] /T-account (accounting)/\nT字褲 T字裤 [T zi4 ku4] /thong (underwear)/\nT恤 T恤 [T xu4] /T-shirt/\nT裇 T裇 [T xu1] /T-shirt/\nUSB手指 USB手指 [U S B shou3 zhi3] /USB flash drive/see also 閃存盤|闪存盘[shan3 cun2 pan2]/\nUSB記憶棒 USB记忆棒 [U S B ji4 yi4 bang4] /USB flash drive/see also 閃存盤|闪存盘[shan3 cun2 pan2]/\nU凸內褲 U凸内裤 [U tu1 nei4 ku4] /contour pouch brief (men's underwear)/\nU型枕 U型枕 [U xing2 zhen3] /travel pillow/\nU型池 U型池 [U xing2 chi2] /(sports) vert ramp/half-pipe/\nU形轉彎 U形转弯 [U xing2 zhuan3 wan1] /U-turn/\nU盤 U盘 [U pan2] /USB flash drive/see also 閃存盤|闪存盘[shan3 cun2 pan2]/\nU盾 U盾 [U dun4] /USB key used as a security token in Chinese online banking/\nVCR VCR [V C R] /video clip (loanword from \"videocassette recorder\")/\nV溝 V沟 [V gou1] /low neckline that reveals the cleavage/décolleté/gully/\nXO醬 XO酱 [X O jiang4] /XO sauce, a spicy seafood sauce invented in Hong Kong in the 1980s/\nX光 X光 [X guang1] /X-ray/\ncos cos [c o s] /(Internet slang) cosplay/to cosplay/to dress up as/\nmua mua [m u a] /(onom.) mwah (sound of a kiss)/\n\r\n\n\nOthers examples are harder to find.  I stumbled upon these:\r\n\n\n\nα射线 = alpha ray; β射线 = beta ray; γ射线 = gamma ray\r\n\r\n\nπ日 = pi day\r\n\r\n\n〇 = zero",
+      "url": "https://chinese.stackexchange.com/a/36543",
+      "author": "Becky 李蓓",
+      "author_url": "https://chinese.stackexchange.com/users/8099/becky-%e6%9d%8e%e8%93%93",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "34751",
+      "text": "The generic way to refer to the highest ruler of any country/region is「君主」, corresponding to monarch.\r\n\n\nIf we talk about an English translation, specifically avoiding how these terms are used in China, Japan, Korea, and Vietnam, then「國王」is used to translate the English equivalent of king and「皇帝」is used to translate emperor, which are strictly gender neutral. Their specifically female equivalents are「女王」and「女皇」, respectively, for regnants (non-consorts), and「王后」and「皇后」for consorts.\r\n\n\n\nMargrethe II,「丹麥女王」 (Queen Regnant of Denmark)\r\n\nAugusta Victoria of Schleswig-Holstein,「德國皇后」(Empress Consort of the German Empire)\r\n\nNapoléon Bonaparte,「法國皇帝」(Emperor of the French)\r\n\nSalman bin Abdulaziz Al Saud,「沙特阿拉伯國王」(King of Saudi Arabia)\r\n\n\n\n\n  Equivalent titles for territories historically surrounding and interacting with China, like Khagan and Raja, have their own Chinese transcriptions (可汗, 羅闍).\r\n\n\r\n\n\n\n\nIn Chinese-language influenced regions, the situation is different, and whether a person holds the titles「王」or「皇」is more complicated.\r\n\n\n\n「皇」as a monarchial title was invented by Qin Shihuang, \"the First Emperor of China\". The「君主」of the previous Zhou Dynasty (and earlier) held the title「王」. Note that the Zhou Dynasty themselves invented another term for highest ruler, called「天子」(son of heaven), which wasn't shared by the predecessing Shang Dynasty. The timeline for the \"highest ruler of China\" title is something like:\r\n\n\n\nShang Dynasty:「后」>「王」(Yes,「后」was a title originally used by Shang Kings. The meaning queen (consort) arose later.)\r\n\nZhou Dynasty:「王」,「天子」\r\n\nQin Dynasty and beyond:「皇」,「天子」\r\n\nOccasionally for non-Han rulers of China, in addition to their Chinese titles:「可汗」\r\n\n\r\n\nThe context for inventing「皇」was the Qin's wars of unification, where the de-facto rulers of the smaller Warring States all declared themselves to be「王」.「皇」was thus invented to be an overlord title. From Qin unification onwards, any \"leader\" of \"a small state\" within China, or in contact with China and admitting themselves into the Sinocentric system, would likely be called a「王」(おう, 왕, vương). In Sinocentric-style vocabulary, they are granted the title of「王」by the Chinese Emperor (封王).\r\n\n\n\nLiu An (劉安),「淮南王」(Prince of Huainan)\r\n\r\n\nFive Kings of Wa,「倭の五王」; see also King of Na gold seal\r\n\r\n\nSejong the Great (世宗大王),「朝鮮國王」(King of Joseon)\r\n\r\n\n\r\n\nFor China,「皇」corresponds to the Chinese Emperor; for Korea, Japan, and Vietnam,「皇」corresponds to their respective「君主」as soon as they are removed from the Sinocentric system.\r\n\n\n\nNaruhito (德仁),「日本天皇」(Emperor of Japan)\r\n\nSunjong (純宗　隆熙帝),「大韓帝國皇帝」(Emperor of the Korean Empire)\r\n\r\n\nLê Lợi (黎利),「大越皇帝」(Emperor of Đại Việt)\r\n\r\n\nTo remain within the Sinocentric system, but simultaneously call themselves「皇」, the monarchs would style themselves「王」only when they deal with China in diplomatic missions. Korean Kings were the only ones which styled themselves「王」and dealt with China as「王」; both Japanese and Vietnamese monarchs styled themselves as「皇」in their own regions.",
+      "url": "https://chinese.stackexchange.com/a/34751",
+      "author": "dROOOze",
+      "author_url": "https://chinese.stackexchange.com/users/18338/droooze",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "38716",
+      "text": "甩锅 means throw the pan literally. Before that we have a slang 背锅 / 背黑锅, means take the blame for others / be made a scapegoat; 锅 / 黑锅 connotes blame. Then 甩锅 is used for the meaning of throw one's blame to others, i.e. 推卸责任 (buck-passing).\r\n\n\nAlso see 背锅的由来.",
+      "url": "https://chinese.stackexchange.com/a/38716",
+      "author": "user4072",
+      "author_url": null,
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "51548",
+      "text": "We do not use 您们 as a plural form in Chinese. If you want to show respect for more than one person with 您, you can add number + 位 to address these persons. For example:\r\n\n您二位 for two persons\r\n\n您三位 for three persons\r\n\n您几位 for a few persons",
+      "url": "https://chinese.stackexchange.com/a/51548",
+      "author": "Henryfrombeijing",
+      "author_url": "https://chinese.stackexchange.com/users/31729/henryfrombeijing",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "55371",
+      "text": "Japanese people created many new words consisting of morphemes of Chinese origin, and created new meanings of some pre-existing words of Chinese origin. Some of these words, or new meanings, were borrowed from Japanese to Chinese / Korean / Vietnamese in written form, and modern Chinese / Korean / Vietnamese pronunciations of relevant Chinese characters were applied.\r\n\nhttps://en.wikipedia.org/wiki/Sino-Japanese_vocabulary says:\r\n\n\nSino-Japanese vocabulary, also known as kango (Japanese: 漢語, pronounced [kaŋɡo], \"Han words\"), refers to Japanese vocabulary that originated in Chinese or was created from elements borrowed from Chinese. ...\r\n\n...\r\n\nWhile much Sino-Japanese vocabulary was borrowed from Chinese, a considerable amount was created by the Japanese themselves as they coined new words using Sino-Japanese forms. These are known as wasei-kango (和製漢語, Japanese-created kango); compare to wasei-eigo (和製英語, Japanese-created English).\r\n\n...\r\n\nMore recently, the best-known example is the prolific numbers of kango coined during the Meiji era on the model of Classical Chinese to translate modern concepts imported from the West; when coined to translate a foreign term (rather than simply a new Japanese term), they are known as yakugo (訳語, translated word, equivalent). Often they use corresponding morphemes to the original term, and thus qualify as calques. These terms include words for new technology, like 電話 denwa ('telephone'), and words for Western cultural categories which the Sinosphere had no exact analogue of on account of partitioning the semantic fields in question differently, such as 科学 kagaku ('science'), 社会 shakai ('society'), and 哲学 tetsugaku ('philosophy'). Despite resistance from some contemporary Chinese intellectuals, many wasei kango were \"back-borrowed\" into Chinese around the turn of the 20th century. Such words from that time are thoroughly assimilated into the Chinese lexicon, but translations of foreign concepts between the two languages now occur independently of each other. These \"back-borrowings\" gave rise to Mandarin diànhuà (from denwa), kēxué (from kagaku), shèhuì (from shakai) and zhéxué (from tetsugaku). Since the sources for the wasei kango included ancient Chinese texts as well as contemporary English-Chinese dictionaries, some of the compounds—including 文化 bunka ('culture', Mandarin wénhuà) and 革命 kakumei ('revolution', Mandarin gémìng)—might have been independently coined by Chinese translators, had Japanese writers not coined them first. A similar process of reborrowing occurred in the modern Greek language, which took back words like τηλεγράφημα telegrafíma ('telegram') that were coined in English from Greek roots. Many of these words have also been borrowed into Korean and Vietnamese, forming (a modern Japanese) part of their Sino-Korean and Sino-Vietnamese vocabularies.\r\n\n\r\n\nSee also https://en.wikipedia.org/wiki/Wasei-kango.\r\n\nWord spelt 文化 happened to have existed in Chinese, but it did not mean \"culture\" in modern meaning of this term. Supposedly it meant \"education through teaching morality, literature, rituals and music\".",
+      "url": "https://chinese.stackexchange.com/a/55371",
+      "author": "Arfrever",
+      "author_url": "https://chinese.stackexchange.com/users/36224/arfrever",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "56530",
+      "text": "There is no serious dispute that, in linguistic and general usage, Cantonese is a Chinese language in English, or 汉语 in Chinese.\r\n\nThe question is that 中文 and 华语/华文, while generally synonyms of 汉语, can carry different connotations or even has semantically narrowed in some cases.\r\n\n\nFirst as a disclaimer, as a native speaker of Mandarin (northeastern China), I am biased towards my own usage/experience and the usage I am used to, which is necessarily incomplete give the size of China and other Chinese-speaking territories. I will first give my first impressions about this question, then clarify where I can find support from other sources.\r\n\nMy first impressions:\r\n\n\n\"我说的是中文歌而你唱的是广东话\" sounded awkward to me, but it was not clear why.\r\n\n\"我说的是汉语歌而你唱的是广东话\" does not sound awkward to me; but I would have immediately registered it as an incorrect statement.\r\n\n\nSimilarly, while I would say of course to \"粤语是汉语\", I have to think and feel I have no choice but to accept \"粤语是中文\" as true.\r\n\n\nAlthough here I cannot discern the difference clearly, there are clear usage differences between 中文 and 汉语 in many cases (at least in my experience): for example, you would almost always say \"中文\" when referring to the Chinese version of a website or book.\r\n\nAs the last character indicate, 中文 may put a little bit of emphasis on the written system of Chinese languages, which nowadays, in relatively formal settings, overwhelmingly correspond to the current standard variety, Mandarin. This does not preclude 中文 from being used for the oral language though, e.g. there is nothing wrong with saying 中文歌 or 中文频道。In the latter case (中文频道, Chinese channels), most TV or radio branded with 中文 would be using Mandarin. The meaning of 中文 has narrowed in some cases compared to 汉语 such that you would expect Mandarin for 中文 since 中文 is more widely used and in many usage the standard Chinese is implied by the term.\r\n\nSemantic narrowing does not have to be logical or technically correct! It is common for absolute synonyms to acquire different specialized meanings or connotations for both to remain in common usage. For example, \"meat\" in English used to refer to all food; \"man\" used to mean (and still mean in some cases) all persons, not just adult males\r\n\n\nGoing back to the incident in the question, there is another point to make.\r\n\n\nThere was some kind of sales activity where people were being given freebies, if they would come up in front of everybody and sing a song \"in Chinese\". I don't recall why there was that qualification because apart from me everybody in the vicinity was a local.\r\n\n\r\n\nI would think that they specified \"Chinese\" as opposed to English or another foreign language. The Chinese variety spoken in Zhengzhou is Mandarin. So while they said Chinese, they expected Mandarin. Whether Cantonese is Chinese or not is not a question people usually think about. They probably just wanted to hear something they or most of the audience could understand.\r\n\nIn the context of music particularly, Cantonese music (especially pop) is a very popular and distinct genre of music. While you will see 华语 is often used to refer to Chinese and \"technically\" lexically equivalent to 中文 (中/华+语/文), 华语歌 in my experience overwhelmingly refers to Mandarin songs.\r\n\nIn this context, some people may also have a narrowed sense of what count as 中文歌, since they may consider Cantonese songs to be sufficiently distinct as a group. This is a well-known source of semantic narrowing and can often happen in special cases (Macs are personal computers, too).\r\n\nWhile I think 95%+ of Mandarin speakers would agree 粤语是汉语， I would expect a significant amount of Mandarin speakers who would not agree that 粤语歌是中文歌 at first sight, even if they may agree with the statement after brief reflection (or not so brief).\r\n\n\nI apologize that the answer is disorganized, but I also hope to share that the relationship between various dialects/topolects/languages in the group of written and oral systems of communications commonly known as Chinese is... complicated. The usage and connotations of words are also hard to discern.",
+      "url": "https://chinese.stackexchange.com/a/56530",
+      "author": "xngtng",
+      "author_url": "https://chinese.stackexchange.com/users/4657/xngtng",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "32949",
+      "text": "Counting distinct characters/words in chinese books is really easy, but what exactly does \"typical\" means?\r\n\n\nYou can solve it by python. \nThen every time you meet a \"typical\" book(txt,mobi,azw format etc), you can count it by yourself.\r\n\n\ninput\n\n\nThe txt file of The Three-Body Problem I:Remembrance of Earth's Past\r\n\nThe txt file of The Three-Body Problem II:The Dark Forest\r\n\nThe txt file of The Three-Body Problem III:Death's End\r\n\n\n\nprogram\n\n\n\nimport sys\nimport string\nfrom collections import defaultdict\nfile_loc=\"tb3.txt\"\ntry:\n    f = open(file_loc,\"r\",encoding='gbk')\n    allstr=f.read()\nexcept UnicodeDecodeError:\n    f = open(file_loc,\"r\",encoding='utf-8')\n    allstr=f.read()\n\n#dict to count chars, default to zero\nd=defaultdict(int) \nfor i in allstr:\n    d[i]+=1\n\n#count how many dinstinct words\n#import jieba\n#for i in jieba.cut(allstr):\n#    d[i]+=1\n\n# one pass filter, you can just use this filter\nfor c in string.printable:\n    d.pop(c,0)\n\n# select chinese characters directly\nunicode_ranges = [0x3007,0x3007],[0x3400,0x4DBF],[0x4E00,0x9FEF],[0x20000,0x2EBFF]\nfor i,key in list(enumerate(d)):\n    if not any(map(lambda x:x[0]<=ord(key)<=x[1],unicode_ranges)):\n        del d[key]\nprint(len(d))\n\n# map word_count to list of chars\nd2=defaultdict(list)\nfor key,val in d.items():\n    d2[val].append(key)\n\n#sort by val\nfor key,val in sorted(d2.items(),key=lambda x:x[0],reverse=True): \n    print(key,val)\n\n\r\n\n\nchinese character reference\r\n\n\nconclusion\n\n\nthree body problem 1: 2854\r\n\nthree body problem 2: 2986\r\n\nthree body problem 3: 3034\r\n\n\n\n(welcome to add your count results of other books here)\r\n\n\n3000 characters cover 100%!,\r\n\n\nYou can use sum(d.values()) to count the total #chinese-characters\nin three body problem 1, you will find 2109 characters covers 99.393256% \n2370 chars(delete char that occurs only once) covers 99.7%,\nIn addition, \r\n\n\nYou said\r\n\n\n\n  there's a rough average of six characters you need to either look up or accept not knowing how to pronounce!\r\n\n\r\n\n\nThat's false in the 99.4% version, you can learn a meaning of character in this way. You are likely to meet the same char again in this book if you only know 2109 characters.\r\n\n\nIf you are insterested in details, see all the resultshere",
+      "url": "https://chinese.stackexchange.com/a/32949",
+      "author": "Voyager",
+      "author_url": "https://chinese.stackexchange.com/users/20986/voyager",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "40305",
+      "text": "It's one of those fixed expressions whose otherwise regular meaning is significantly and conspicuously altered by the modal 了, that introduces change semantics.\r\n\nThe phrase 「你怎么（样）～」 in itself means \"How do you...?\". If you add a modal 了 signifying change, it becomes：\r\n\n\n\"How do you... now\" (as opposed to before)\r\n\n\r\n\n...which in an idiomatic translation becomes: \"What happened to you?\". The English version precisely conveys change semantics, as it implies that you had no issue earlier, but you might have some now.\r\n\nA similar result happens with this other expression:\r\n\n\n我知道 I know\r\n\n我知道了 I know now = I got it\r\n\n\r\n\nAnd also this one, though I must admit this is my own interpretation, and I have no scientific evidence to support it:\r\n\n\n算 to count, to consider as\r\n\n算了 counted (as in, not counted before, but counted now) = forget about it",
+      "url": "https://chinese.stackexchange.com/a/40305",
+      "author": "blackgreen",
+      "author_url": "https://chinese.stackexchange.com/users/12003/blackgreen",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "40648",
+      "text": "「兩」 here is basically a synonym of 「幾」 (several). 「少說兩句」 means 「少說幾句」, that is, the argument arose out of speaking too much (more likely to drag up disagreements and past grievances), so speaking less is a way of not adding fuel to the fire.\r\n\nIt's not really a way of breaking up the fight, but a way of calming the situation down.",
+      "url": "https://chinese.stackexchange.com/a/40648",
+      "author": "dROOOze",
+      "author_url": "https://chinese.stackexchange.com/users/18338/droooze",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "45438",
+      "text": "Maybe forget \"envy\":\r\n\n幸亏我不是你。\r\n\nLuckily, I am not you.\r\n\nor\r\n\nRather you than me! (Not very consoling though!)",
+      "url": "https://chinese.stackexchange.com/a/45438",
+      "author": "Pedroski",
+      "author_url": "https://chinese.stackexchange.com/users/6991/pedroski",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "51249",
+      "text": "To understand the meaning of 小炒, you need some more background information.\r\n\nChinese factories or companies normally employ chefs to cook for employees, and chefs need to cook with super big pot or stew. This kind of dish is called 大锅菜, literally it means big pot dish.\nCompared with 大锅菜, there are also dished cooked with small pot and more work. This kind of dishes are called 小炒, literally it means small stir-fry.\nSo slowly, 小炒 is used to describe dishes that need special care and more work. Compared with 炒牛肉, 小炒牛肉 needs more care and work.",
+      "url": "https://chinese.stackexchange.com/a/51249",
+      "author": "Henryfrombeijing",
+      "author_url": "https://chinese.stackexchange.com/users/31729/henryfrombeijing",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "33976",
+      "text": "grammar topic:complements of duration with object, raised at this site several times (still searching locations),anyhow here is an excerpt from Yufa! A Practical Guide to Mandarin Chinese Grammar 13 The complement of duration\r\n\n\n(b) The verb-repetition pattern\r\n\n\nThe verb-repetition pattern is: verb + object + verb + complement. When the verb has\nan object, the verb must be repeated before the complement of duration appears.昨天他跳舞跳了一个晚上，所以今天早上起得很晚。 \nHe danced all night last night, so he got up late this morning.\n张：王老师教书教了多长时间了？   Zhang: How long has Teacher Wang been teaching? 李：他教了快十五年了。Li: He has been teaching for almost 15 years",
+      "url": "https://chinese.stackexchange.com/a/33976",
+      "author": "user6065",
+      "author_url": "https://chinese.stackexchange.com/users/6065/user6065",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "40263",
+      "text": "「莲花出淤泥而不染」，象征纯洁 (lotus flower came from mud but not stained by it. Symbolizing purity.)\r\n\n\nYour teacher described him as 口吐莲花 in an ironic way,  mocking his foul mouth\r\n\n\nIdiom 舌灿莲花: 譬喻说话的文采和美妙 (\"the tongue sparks lotus flower\" refers to having the literary talent to speak beautifully.)\r\n\n\nAgain, ironically, your teacher was mocking his lack of literary talent and his incoherent speeches",
+      "url": "https://chinese.stackexchange.com/a/40263",
+      "author": "Tang Ho",
+      "author_url": "https://chinese.stackexchange.com/users/13882/tang-ho",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "47918",
+      "text": "「感到『鴨力』」 (Mandarin Pinyin: Gǎn dào yālì) is pronounced exactly the same as 「感到『壓力』」 (to feel pressure), where 「壓力」 means pressure (both literally, as in mechanical pressure, and figuratively, as in psychological pressure).\r\n\nThe pun-meme derives from 「鴨」 (duck) and 「壓」 (pressure) being homophones, depicted by a duck pressing down on a depressed-looking cat.",
+      "url": "https://chinese.stackexchange.com/a/47918",
+      "author": "dROOOze",
+      "author_url": "https://chinese.stackexchange.com/users/18338/droooze",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "52692",
+      "text": "乖\r\n\n\n”俗語稱乖巧\"\r\n\n\r\n\nAccording to Wiki, 乖 does mainly mean \"break away from the norm\" and only meant \"well behave\" in slang.\r\n\n乖 meaning obedient may have come from 乖巧\r\n\n乖 (unusually) was used as an adverb to describe the degree of pleasing here\r\n\n乖巧 -->  乖  - an obedient child is unusual (unusually pleasing)\r\n\nIt is like English using \"sick\" for \"great\" e.g \"he has the sick skill\" = \"he has a skill so great that's to the point of abnormal (sick)\r\n\nAnother example is 贼 in slang usage\r\n\n贼 (immoral) --> abnormal --> greatly/ extremely e.g. 贼好吃 (extremely delicious - it is a crime to be so delicious )",
+      "url": "https://chinese.stackexchange.com/a/52692",
+      "author": "Tang Ho",
+      "author_url": "https://chinese.stackexchange.com/users/13882/tang-ho",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "58669",
+      "text": "Both 不回(did not return) and 没回(haven't returned) can be used in this sentence, but there is a subtle difference between the two\r\n\n[不 + V ]= [do not + V] (implies refusing to act is a likely possibility)\r\n\n[没 + V] = [without + V] (simply stating lack of action without implication of intention behind)",
+      "url": "https://chinese.stackexchange.com/a/58669",
+      "author": "Tang Ho",
+      "author_url": "https://chinese.stackexchange.com/users/13882/tang-ho",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "32694",
+      "text": "If you learn the context, you will notice it is more complicated than the probable duplicate answer links. \r\n\n\n\n  Context 1 : 我不喜欢黄（色）的，我喜欢白（色）的。 \r\n\n\r\n\n\nThis shows a preference for particular stuff with attributes other than the color, color is used to highlight the choice, and that is why 的is used. E.g. there are white and yellow candies in different flavors. Instead of specifying the flavor, one may use their color to indicate the choices.\r\n\n\n\n  Context 2 : 我不喜欢黄色，我喜欢白色。\r\n\n\r\n\n\nThis shows explicit preference in color. E.g. there are two pairs of pants that look exactly the same, and the person likes the white color. \r\n\n\nThough in daily life, both can be used interchangeably in an ambiguous way. However, for a writer, this will give explicit characteristic to the character in their writing.",
+      "url": "https://chinese.stackexchange.com/a/32694",
+      "author": "mootmoot",
+      "author_url": "https://chinese.stackexchange.com/users/15121/mootmoot",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "33219",
+      "text": "The following text was copied from 重編國語辭典修訂本 website (http://dict.revised.moe.edu.tw/cgi-bin/cbdic/gsweb.cgi?o=dcbdic&searchid=W00000002040), licensed under Creative Commons Attribution-NoDerivs 3.0 Taiwan, with the attribution to the Ministry of Education, R.O.C.\r\n\n\n\n\n蛋\r\n\n\n\n  [名]\r\n\n\r\n\n\n[noun]\r\n\n\n\n  1 鳥類和爬蟲類所生帶有硬殼的卵，受精之後可孵出小動物。如：「雞蛋」、「蛇蛋」、「下蛋」。\r\n\n\r\n\n\nThe hard-shell oval from birds or reptiles, which can produce small animals after fertilization. e.g. 雞蛋 (chicken egg), 蛇蛋 (snake egg), 下蛋 (to lay eggs).\r\n\n\n\n  2 形狀像蛋的東西。如：「臉蛋兒」、「山藥蛋」。\r\n\n\r\n\n\nAn egg-shaped thing. e.g. 臉蛋兒 (face), 山藥蛋 (potato).\r\n\n\n\n  3 斥責或罵人的話。用以比喻人或動作。如：「渾蛋」、「笨蛋」、「壞蛋」、「滾蛋」、「完蛋」、「糊塗蛋」。\r\n\n\r\n\n\nA word to insult people, used as a metaphor for the action of humans. e.g. 渾蛋 (fucking asshole), 笨蛋 (stupid asshole), 壞蛋 (scoundrel asshole), 滾蛋 (Go fucking away!), 完蛋 (to be fucking finished), 糊塗蛋 (confused asshole).\r\n\n\n\n  4 中國南方沿海少數民族之一。同「蜑」。如：「胡夷蛋蠻」。《宋史．卷三一．高宗本紀八》：「閏月丙午，罷廉州貢珠，縱蛋丁自便。」\r\n\n\r\n\n\nA minor ethnicity in coastal South China, also written as 蜑. e.g. 胡夷蛋蠻.\r\n\n\n\n\n\n\n\n\n蛋 in 完蛋 is definitely the third meaning: a word to insult people, used as a metaphor for the action of humans. This meaning is similar to ‘balls’ in English, the slang term of ‘testicles’.",
+      "url": "https://chinese.stackexchange.com/a/33219",
+      "author": "Victor",
+      "author_url": "https://chinese.stackexchange.com/users/3573/victor",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "33284",
+      "text": "Yes, adding the 没 at the end makes it a question. In this case, it is equivalent to \"你找到你爸爸了吗？\"\r\n\n\nWithout the 没, it would be \"You found your dad\". With the 没 makes it \"Have you found your dad?\". \r\n\n\nIt's kind of a shortened version of something like \"Have you or haven't you found your dad?\" (你有没有找到你爸爸？）(This is where the 没 comes from)\r\n\n\n\n\n你找不找到你爸爸了 doesn't really mean what you would think it would (\"Have you found your dad?\"). \r\n\n\nInstead, this pattern (Verb + 不 + verb ... ) would be something like \"你找不找得到你爸爸？”. This would mean \"Are you able to find your dad?\"\r\n\n\nYou can however say \"你找没找到你爸爸？\" if you want to use this form.",
+      "url": "https://chinese.stackexchange.com/a/33284",
+      "author": "Stephen C",
+      "author_url": "https://chinese.stackexchange.com/users/20749/stephen-c",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "33323",
+      "text": "谢 is a verb for 'to thanks'. It is mostly used in literary form, e.g. \"谢天谢地\", \"谢主隆恩. \r\n\r\n\nIn colloquial form \"多谢\" (literally means 'many thanks' or 'thanks a lot') would replace \"谢\" for \"thanks\". It is often used as a proclamation, e.g. \"多谢!\". \"多谢\" is also used as a common verb, e.g. 要多谢上帝 (have to thanks God)\r\n\r\n\n\"谢谢\" (reduplicating 谢 to stress a higher degree) is also commonly used as a proclamation, e.g. \"谢谢!\". However, \"要谢谢上帝\" is less common than \"要多谢上帝\" when both are used as a common verb\r\n\r\n\n\"感谢\" is less common as a proclamation than 多谢 or 谢谢. Far fewer people would say \"感谢你\" instead of \"多谢你\" or \"谢谢你\" ; However, it is used as a common verb the most.  \"要感谢上帝\" is more common than \"要多谢上帝\" or \"要谢谢上帝\". And \"感谢\" is also a noun for \"gratitude\"\r\n\r\n\n\n\nConclusion:\r\n\n\n多谢 (thanks) - 1. proclamation; 2. verb\r\n\n\n谢谢 (thanks) - 1. proclamation; 2. verb\r\n\n\n感谢 (thanks/ gratitude) - 1.verb;  2.noun (e.g.這份感谢 = this gratitude)\r\n\n\nproclamations are terms like: 多谢! 對不起 (sorry)! 可惡 (damn)!\r\n\n\n跪谢 literally means \"kneel down and thanks\" it is a shortened form of  \"跪下說多谢\", which is a verb phrase\r\n\n\nSimilar to 叩谢 (叩頭感谢) kowtow and thanks",
+      "url": "https://chinese.stackexchange.com/a/33323",
+      "author": "Tang Ho",
+      "author_url": "https://chinese.stackexchange.com/users/13882/tang-ho",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "33553",
+      "text": "身高 is short for 身體高度\r\n\n\n體重 is short for 身體重量\r\n\n\n身體 can be shortened to either 身 or 體\r\n\n\nTherefore, 身重 and 體高 are also legitimate shortened forms of 'body weight' and 'body height' \r\n\n\nEspecially 體高-- it is the proper term for describing the height of non-human object. \r\n\n\nFor example: 體高 in \"高達體高18米\" (Gundam's height is 18M) is the correct term, because Gundam is a machine, not a person\r\n\n\nWe use 身高 and 體重 far more often than 身重 and 體高 when describing a human's height and weight, eventually, no one use 身重 and 體高 to describe a human's height and weight anymore.",
+      "url": "https://chinese.stackexchange.com/a/33553",
+      "author": "Tang Ho",
+      "author_url": "https://chinese.stackexchange.com/users/13882/tang-ho",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "34247",
+      "text": "adding some thoughts here as a native speaker:\r\n\n\n\nYou can say 前几天爸妈去出差了。There's no semantic difference to me in this case.\r\n\r\n\nUnder the hood, the syntax are different. In 去出差, 去 indeed means \"to go\", and the phrase's nothing more complicated than the literal translation you've mentioned: \"go on a business trip\". \nBut in 出差去, it's the 出差 that's the verb. 去 following verbs, just adds the feeling of \"already gone\". For example, 他吃晚饭了 means he's had dinner, while 他吃晚饭去了 means he's left for dinner.\n出差 business trip itself already carries the meaning of gone/left. Therefore in this case, it actually doesn't make a big difference with or without 去 in the end.\r\n\r\n\nJust like \"go\" in English, 去 sometimes can be tricky in terms of pragmatics. In user3306356's example 咱们看电影去。 看电影去 has a more cheerful, friendly tone compared to 咱们去看电影。In fact, the 去 + verb sounds so decisive that I rarely hear people use it without adding a 吧 in the end to soften the tone, when proposing an idea in daily communication.",
+      "url": "https://chinese.stackexchange.com/a/34247",
+      "author": "DaPanda",
+      "author_url": "https://chinese.stackexchange.com/users/22211/dapanda",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "35315",
+      "text": "No, it's a transliteration.\r\n\n\nThe Chinese term「邏輯」first appeared in a Chinese translation of John Stuart Mill's A System of Logic, Ratiocinative and Inductive. The Chinese translation title is 《穆勒名學》 by 嚴復, and the Chinese word「邏輯」is directly explained there:\r\n\n\n\n  案邏輯此翻名學。其名義始於希臘。為邏各斯一根之轉。邏各斯一名兼二義。在心之意。出口之詞。皆以此名。引而申之。則為論為學。故今日泰西諸學。其西名多以羅支結響。羅支即邏輯也。\r\n\n\r\n\n\n\n\nTo add, the only manner of any kind of semantic matching is「輯」(compile), which is the explanation of「邏各斯」turning into「邏輯」. From the same paragraph:\r\n\n\n\n  ...故邏各斯名義最為奧衍。而本學之所以稱邏輯者。以如貝根言。是學為一切法之法。一切學之學。明其體之尊。為用之廣。則變邏各斯為邏輯以名之。\r\n\n\r\n\n\nbut this isn't a semantic matching of the Greek root, and more a semantic matching of the rather wide application of the suffix -ology.",
+      "url": "https://chinese.stackexchange.com/a/35315",
+      "author": "dROOOze",
+      "author_url": "https://chinese.stackexchange.com/users/18338/droooze",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "36277",
+      "text": "生产 refers to human kind activities; i.e. to produce / manufacture / make / create (as the effect of human subject will).\r\n\n\n产生 refers to natural activities; i.e. generate / come into being (as the effect of some kind process).\r\n\n\nAs a side note 生产 could mean parturition too.\r\n\n\nAs the examples you've showed,\r\n\n\n\n  病毒是怎样产生的?\r\n\n  导体中就会产生电流\r\n\n\r\n\n\nBoth 产生 are used for the context not containing subjective initiative, especially the intent of to make / create.\r\n\n\n\n  操作人员对自己生产的产品要做到自检\r\n\n\r\n\n\n生产 is used for the intent of human kind activities, i.e. manufactured by the operator.\r\n\n\n\n  巧克力可用于生产时增加体力，红糖是产后补血之用\r\n\n\r\n\n\n生产 means parturition here.",
+      "url": "https://chinese.stackexchange.com/a/36277",
+      "author": "user4072",
+      "author_url": null,
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "36829",
+      "text": "Systems designed to represent pronunciation and to be practical at the same time don't have a 1:1 mapping between spoken sounds and written symbols. Or in other words, each sound can be represented using many symbols, or perhaps more commonly, each symbol is used to represent more than one sound. There are countless examples of this in other languages, of course.\r\n\n\nThe only exception is IPA (International Phonetic Alphabet), where the goal is to use one symbol to represent one sound, but this is hardly practical and would never be adopted as the standard way of writing a language for non-linguists.\r\n\n\nPinyin certainly does not have a 1:1 mapping between sounds and letters. Indeed, looking at the individual letters is the wrong way to approach the question, but more about that later. In Pinyin, there are plenty of examples where one letter can stand for numerous sounds, and you have identified one of them: e\r\n\n\ne can be pronounced in three different ways (or four if you want to be picky):\r\n\n\n\nFirst, when it’s the only vowel, it is a close-mid back vowel [ɤ]. This is the sound in 饿 (hungry) or 哥 (older brother), for example.\r\n\nSecond, following an i, such as in lie, die or xie, it becomes a close-mid front vowel [e] instead. This is the sound you're asking about, e.g. 夜 (night). Note that the final -ie is spelt ye when there's no initial.\r\n\nThird, before the nasals -n and -ng, it becomes central vowel [ə], for example in 冷 (cold). A short version of this is pretty close to the sound used when the syllable is reduced, which is the case in your 的 and 地.\r\n\nFourth, in some analyses, the e in e.g. mei and mie are treated as different sounds, with the first using [e] as we have already discussed, and the second [ɛ].\r\n\n\n\nPlease note that the spoken sounds of course come first, and the writing of those sounds comes afterwards. Saying \"e is pronounced like this\" is not really the right way to approach the problem; a better way of looking at it would be \"this sound is written using the letter e\", which is simultaneously true for a number of sounds (four in this case).\r\n\n\nI normally advise students to think of Mandarin pronunciation in terms of initials and finals, which is the traditional way of breaking down syllables in Mandarin. I don't recommend this just because it's traditional, though, but because it helps you stop thinking about how e is pronounced.\r\n\n\nThere are only roughly 40 finals in Mandarin. Learn that the final -ie is pronounced in one way, and that the finals -en and -eng are pronounced in other ways instead. Those are different finals and should be treated differently. Yes, they all contain e, but that mostly leads to confusion, although it is very convenient to type. Yes, it will take you longer to learn, but it will lead to less confusion and hopefully better pronunciation.\r\n\n\nIf you're curious about other learner-related problems with Pinyin, such as other cases where one letter stands for many sounds (i is the most obvious example because the sounds are completely different), I've summarised the important ones here: A guide to Pinyin traps and pitfalls: Learn Mandarin pronunciation, which also contains some audio samples.",
+      "url": "https://chinese.stackexchange.com/a/36829",
+      "author": "Olle Linge",
+      "author_url": "https://chinese.stackexchange.com/users/507/olle-linge",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "38446",
+      "text": "See https://read01.com/zh-hk/4DDkPPQ.html:\r\n\n\n當詢問老闆，這個麵館為什麼要把店名取為「曱甴 (sic) 曱甴 面 館」時，老闆說這兩個字讀「Ga ga」，就是當地方言「肉」的意思。\r\n\n通過公開資料顯示，老闆提到的「gǎ gǎ」實為「朒朒」。\r\n\n\r\n\nEither the store owner made it up, or it's a very localised usage of those characters. The pronunciation is 「嘎嘎」 (「朒」 is a variant of 「嘎」), which is a colloquial Sichuanese word for meat.",
+      "url": "https://chinese.stackexchange.com/a/38446",
+      "author": "dROOOze",
+      "author_url": "https://chinese.stackexchange.com/users/18338/droooze",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "38911",
+      "text": "Texts written for schoolchildren will be annotated with phonetic symbols. The last sentence indicates that this poster is made for schoolchildren:\r\n\n\n如果發現了，趁著沒孵化之前通知老師來移除。\r\n\nIf any [eggs] are found, take the opportunity to let the teacher know, so that they can remove [the eggs] before they hatch.",
+      "url": "https://chinese.stackexchange.com/a/38911",
+      "author": "dROOOze",
+      "author_url": "https://chinese.stackexchange.com/users/18338/droooze",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "39627",
+      "text": "Ah, the latest offering from the (latter-day) Meme Renaissance.\r\n\nThere is the \"historical\" context, which is outlined very well on KnowYourMeme. To quote:\r\n\n\nPrior to January 20th, 2020, Kuaishou user zaq13520000789 posted a video of himself rotating in the snow while singing Chinese song \"Yi Jian Mei\" (\"Spray of Plum Blossoms\").\r\n\n\r\n\nIt was then incorporated into the \"This Collab Needs to Happen in 2020\" trend, and made its way onto YouTube.\r\n\nThe rise in popularity in May 2020 came with its edited version on Tik-Tok as well as Instagram and Twitter; on Tik-Tok it is paired with Deep Fried visuals. The distinctive physical appearance of Zhang Aiqin has also aided with its popularity.\r\n\nAs for the meaning, it falls in line with the \"deep-fried conversation\", referring to clichéd conversations (and meme formats). This video / reply is generally used (at the moment - June 2020!) on these platforms to dismiss a conversation or provide a humorously irrelevant response.",
+      "url": "https://chinese.stackexchange.com/a/39627",
+      "author": "Michaelyus",
+      "author_url": "https://chinese.stackexchange.com/users/484/michaelyus",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "39801",
+      "text": "In Chinese grammar, words as 什么 are commonly known as interrogative substitutes, they substitute the word that should be found in the answer.\r\n\nTherefore, they have inherent interrogative semantics, and don't require interrogative particles at the end of the sentence.\r\n\nFor example:\r\n\n\n你在吃什么？What are you eating?\r\n\n我在吃麻婆豆腐 I'm eating \"mapo\" tofu.\r\n\n\r\n\nAs you can see, the interrogative substitute and the noun phrase that answers the question are in the same place, and there's no 吗。\r\n\nWhen you do place an interrogative particle at the end of the sentence, the interrogative substitute plays the role of an indefinite pronoun. We can summarize this in the following table:\r\n\n\n什么，什么东西 -- what? -- anything -- (thing)\r\n\n哪里，什么地方 -- where？-- anywhere -- (place)\r\n\n谁，什么人 -- who? -- anyone -- (person)\r\n\n\r\n\nA couple examples more:\r\n\n\n你包里有什么东西？What's in your bag?\r\n\n你包里有什么东西吗？Is there anything in your bag?\r\n\n\r\n\n\n这个周末你准备去什么地方？Where do you plan to go this weekend?\r\n\n这个周末你准备去什么地方吗? Do you plan to go anywhere this weekend?\r\n\n\r\n\n\n谁认识他？Who knows him?\r\n\n谁认识他吗？Does anyone know him?\r\n\n\r\n\n\nSo your sentence:\r\n\n\n你有什么事吗 (interrogative + particle = indefinite) do you have anything? (= is there something wrong?)\r\n\n\r\n\n\n你有什么事 (interrogative) what do you have? (= what's the matter)\r\n\n\r\n\nAt the end of the day, in this particular example both sentences can actually be translated as \"what's the matter\", since in Chinese 有事 has an idiomatic meaning, but in general:\r\n\ninterrogative substitute + 吗 = indefinite pronoun.",
+      "url": "https://chinese.stackexchange.com/a/39801",
+      "author": "blackgreen",
+      "author_url": "https://chinese.stackexchange.com/users/12003/blackgreen",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "42474",
+      "text": "Actually the 蒜 is evidence of a substrate influence from an Austroasiatic language (ancestor of Vietnamese xoài or Khmer ស្វាយ [svaay]) in this context. Indeed, this lexeme actually does have its own Chinese character, 檨, with Mandarin pronunciation shē (ㄕㄜ).\r\n\nIt is the Hakka and Min varieties which use this 檨 lexeme:\r\n\n\nTaiwanese Min Nan: soāiⁿ (Peh-oe-ji), suāinn (Tai-lo), ㄙㄨㆮ˫ (Zhuyin)\r\n\nFuzhounese Min Dong: suông (Bang-ua-ce)\r\n\nTaiwanese Hakka: sôn (Phak-fa-sü)\r\n\n\nIn many of these varieties, the pronunications of 蒜 are very close:\r\n\n\nTaiwanese Min Nan: soàn (Peh-oe-ji)\r\n\nFuzhounese Min Dong: sáung (Bang-ua-ce)\r\n\nTaiwanese Hakka: son (Phak-fa-sü)\r\n\n\nHence the substitution of 蒜 was motivated by phonetic similarity (假借) with the lack of \"availability\" of this 檨 character.\r\n\nIn many of these, the collocation 番檨, preferred in Min Dong and certain varieties of Hakka, may help distinguish it from just 蒜. Or it may just be that mangoes came a bit later to the northeastern Fujian area than the southern area.",
+      "url": "https://chinese.stackexchange.com/a/42474",
+      "author": "Michaelyus",
+      "author_url": "https://chinese.stackexchange.com/users/484/michaelyus",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "45209",
+      "text": "It seems the author returned home after a long period of absence. He felt heartbreak and lost because the person who used to greet his homecoming with heartwarming smiles was gone, but the yard of unattended, wildly grown, green trees.\r\n\n高高矮矮 means \"uneven in height\" - some are tall and some are short. Used here, it describes the scene of unattended trees that grows wild, as the person who used to tending the garden/yard has left or passed away.",
+      "url": "https://chinese.stackexchange.com/a/45209",
+      "author": "r13",
+      "author_url": "https://chinese.stackexchange.com/users/27690/r13",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "48171",
+      "text": "First of all, I am not sure why the downvote on the question. It's a legitimate question at a basic level.\r\n\nNow back to the question. Both are correct. /jiao/ literally \"call\".\r\n\n/wo de ming zi shi .../ roughly translated to: My name is ...\r\n\n/wo de ming zi jiao .../ My name is called ... (or, better, I am called ...)\r\n\nI don't know why you thought the first one is the ONLY correct form. Perhaps it's what is in your textbook? Or it's what your teacher teaches in class? But in a language, it's very common to have more than one way to say something, especially something as common, and basic, as \"my name is ...\".\r\n\nWelcome to language learning!",
+      "url": "https://chinese.stackexchange.com/a/48171",
+      "author": "monalisa",
+      "author_url": "https://chinese.stackexchange.com/users/6351/monalisa",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "48197",
+      "text": "It is like \"in a sec\" in English.\r\n\nIt depends on the speaker, sometimes it's few minutes but like if you are waiting for your girlfriend to put on her makeup, 马上 may mean an hour.",
+      "url": "https://chinese.stackexchange.com/a/48197",
+      "author": "Charles chen",
+      "author_url": "https://chinese.stackexchange.com/users/29151/charles-chen",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "50241",
+      "text": "Does 兩點九 have two different meanings? Or does it always mean 2:45?\r\n\n\nIt does not have two different meanings. It means 2:45.\r\n\nWe can also say 兩點四十五分。 In fact, it's more direct to say 兩點四十五分, if we're looking at a digital clock, since this is what is displayed. With a traditional clock with two hands and 12 numbers each representing a 5-minute period, 兩點九 or 兩點九個字 is more direct.\r\n\n2:09 is 兩點零九分。",
+      "url": "https://chinese.stackexchange.com/a/50241",
+      "author": "monalisa",
+      "author_url": "https://chinese.stackexchange.com/users/6351/monalisa",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "52648",
+      "text": "Let us look at the reconstructions (specifically, at Baxter-Sagart):\r\n\n\n吏 (lì) 'officer' is [r]əʔ-s;\r\n\n史 (shǐ) 'scribe' is s-rəʔ;\r\n\n使 (shǐ) 'to send, to cause' is s-rəʔ;\r\n\n使 (shì) 'to be sent as an envoy; envoy' is s-rəʔ-s.\r\n\n\nI will append also the probably basic etymon, even though it is written with an unrelated character:\r\n\n\n理 (lǐ) 'envoy' is m(ə).rəʔ (or probably just rəʔ for this word).\r\n\n\nThe relation between all the words is clear:\r\n\n\nwe have a basic root rəʔ 'to serve' (which, per Schuessler, is the same as 理 'to regulate, to administer'; Baxter-Sagart p. 144),\r\n\n\r\n\nfrom which we get 吏 'officer' rəʔ-s with the ordinary\nnominalizing suffix -s,\r\n\n\r\n\nwith the valency-increasing prefix s- we move to 使 'to send, to\ncause' s-rəʔ,\r\n\n\r\n\nand finally nominalize the latter as 使 'envoy' s-rəʔ-s ('one who\nis sent').\r\n\n\r\n\n\n(The verbal meaning for 使 'to be sent as an envoy' s-rəʔ-s seems to be a later development when the Old Chinese morphology alrealy broke up at it became possible to just fluidly change parts of speech, per Schuessler p. 350; same for 史 'scribe' s-rəʔ, which looks like a direct change of parts of speech from 使 'to send, to cause, to employ' s-rəʔ).\r\n\nFrom these on, the current pronunciations are all directly derivable. Thus, 吏 actually maintains the original consonant the best of all; all the rest in the group use the valency-inclreasing s- prefix and thus obtain the initial s-r- cluster, which is quite expectedly simplified to a retroflex version of [s], that is, [ʂ].",
+      "url": "https://chinese.stackexchange.com/a/52648",
+      "author": "Alexander Z.",
+      "author_url": "https://chinese.stackexchange.com/users/20076/alexander-z",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "32787",
+      "text": "\"他(問/求/向)我借钱，但我没借给他\" would make more sense, \r\n\n\r\n\n\n'管' has many meanings and it is a shorthand for many terms including  管理(to manage) ,  监管 (to supervise),  管制 (to restrict),  掌管 (to control) and 包管(guarantee) etc..\r\n\n\nIn '他管我借钱，但我没借给他' the most logical meaning for '管' is 'to manage' which implies 'to count on' or 'to rely on' \r\n\n\n\n  管 = to manage --> put responsibility on --> counting on --> depend/ rely on\r\n\n\r\n\n\nSo the translation of '他管我借钱，但我没借给他' should be \"He was counting on me to lend him money, but I didn't lend him any\"\r\n\n\nother example of 管 as different shorthand:\r\n\n\n在這處住我管你一日三餐 = 在這處住我(包)管你一日三餐 (you live here and I'll guarantee you three meals a day)\r\n\n\n香煙的銷售管得很嚴 = 香煙的銷售(监)管得很嚴 (The sales of cigarettes is supervised very strictly)\r\n\n\n我管你去死 = 我(哪)管(得)你去死 (I don't care if you die)",
+      "url": "https://chinese.stackexchange.com/a/32787",
+      "author": "Tang Ho",
+      "author_url": "https://chinese.stackexchange.com/users/13882/tang-ho",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "33129",
+      "text": "小吃: snack. Examples: steam bun, hot dog, baked sweet potato (most street food stall's cooked food are considered 小吃.) There are also cold served 小吃 like cold cut meat or cheese on cracker (mostly served in parties)\r\n\n\n零食: snack/ junk food. Examples: chips, candies\r\n\n\nMost noticeable difference: We call 零食 junk food but not 小吃",
+      "url": "https://chinese.stackexchange.com/a/33129",
+      "author": "Tang Ho",
+      "author_url": "https://chinese.stackexchange.com/users/13882/tang-ho",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "33148",
+      "text": "主菜 is typically the best dish in a banquet, in biological terms, the proteins.\r\n\n\n主食 is referring to carbohydrates, namely noodles or rice.\r\n\n\nIn China, we usually eat 主食 with some dishes, and the dishes are called 菜。The dishes could be meat, vegetables, seafood and so on, but not carbohydrates.",
+      "url": "https://chinese.stackexchange.com/a/33148",
+      "author": "zyy",
+      "author_url": "https://chinese.stackexchange.com/users/19859/zyy",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "33432",
+      "text": "\"尊敬的\": to your boss or leader (the person who has power and you are not familiar with)\r\n\n\n\"亲爱的\": to your mother or lover, etc.\r\n\n\n\"敬爱的\": the person who teach you, guide you, and also care about you or love you. (tutor, teacher, mentor, etc.)",
+      "url": "https://chinese.stackexchange.com/a/33432",
+      "author": "Xuling Chang",
+      "author_url": "https://chinese.stackexchange.com/users/21690/xuling-chang",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "33575",
+      "text": "This is from my personal understanding only!\r\n\n\n\"And\" in English may be used to join words, phrases and sentences, but \"和\" in Chinese should be used only to join words to be used for listing.\r\n\n\n\"而且\" is used to join sentences, similar concepts together for reinforcement.\r\n\n\n\n\nHere are sentences specifically made for \"和\":\r\n\n\n\n我今天和明天都可以。 I am available on today and tomorrow.\r\n\n我可以跑步和游泳。 I can run and swim.\r\n\n\n\nand for \"而且\":\r\n\n\n\n我今天可以，而且我明天也可以。 I am available on today, and I am also available on tomorrow.\r\n\n我可以跑步，而且我也可以游泳。I can run, and I can also swim.\r\n\n\n\nOf course, when you write, make the sentences concise. But when you are speaking, and would like to add additional information on the spot, make sure not to use the wrong word.\r\n\n\n\n\nA few more examples that use neither \"和\" nor \"而且\". Because the sentences are not similar concepts to be reinforced.\r\n\n\n\nI went to the supermarket to buy drinks, and met Li.\r\n\n\n我去超市買飲品時，遇到了李。\r\n\r\n\nHe said a joke and I could not hold the laughter.\r\n\n\n他說了個笑話，然後我就忍不着笑。\r\n\r\n\nHe pulled me aside, and told me a story.\r\n\n\n他把我拉到一邊，然後跟我講了個故事。",
+      "url": "https://chinese.stackexchange.com/a/33575",
+      "author": "Daniel Cheung",
+      "author_url": "https://chinese.stackexchange.com/users/11486/daniel-cheung",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "33988",
+      "text": "The tones system is actually one of the easiest parts of mapping Middle Chinese to any modern Chinese variety. This information has been assembled on the Wikipedia entry for Four tones (Middle Chinese). For modern standard Mandarin, this is rather simple and pretty consistent, apart from 阴入 (unvoiced initial consonant with final 'stop' consonant) which is almost completely irregular.\r\n\n\r\n\nIt is possible to map all the regular sound changes from Middle Chinese to any (well documented) modern Chinese variety; see page 30 of this paper. In the case of 浹:\r\n\n\r\n\n\n\n浹 as a 阴入 character (子協切 , 子 is unvoiced and so 阴, 協 belongs to 入) falls into \"tone unpredictable\", and you also expect more problems on the way.\r\n\nThe 子 resulting in j- and not z- is actually predictable and mostly regular in Mandarin. You mention *zie, which of course is not valid a pinyin syllable in modern standard Mandarin, but actually was valid in the Mandarin of previous centuries, and retained in Peking opera stage pronunciation. This sound change is called the loss of the \"round-sharp distinction\" (尖团音) from Beijing Mandarin in about the late 19th century (judging from the Western dictionaries of the time), which merged the /ts/ sound of 子 into the /tɕ/ sound of 即 if there was an /i/ sound after it (after applying other changes first though...)!. In the parlance of the Qieyun 切韵 dictionary, we would say \"because 協 is in division IV\". From a linguistic perspective, it is just the \"palatalisation of alveolar sibilants before /j/\".\r\n\nThe -ia in 浹 is irregular: we would expect -ie from the fanqie. This irregularity is common across all the characters with 夾 as a phonetic, so at least it was (semi-)consistent!\r\n\n\n\nCertainly. The details will differ. It must also be said that the topolectal differences contribute a lot to our understanding of fanqie. Additionally, it has often been the major source of training speakers to speak in topolect, especially when it comes e.g. to personal names, to formal loanwords.",
+      "url": "https://chinese.stackexchange.com/a/33988",
+      "author": "Michaelyus",
+      "author_url": "https://chinese.stackexchange.com/users/484/michaelyus",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "questions": [
+    {
+      "query": "What is an “exoactive” Chinese character?",
+      "relevant": [
+        "39654"
+      ],
+      "url": "https://chinese.stackexchange.com/questions/39648/what-is-an-exoactive-chinese-character",
+      "author": "Axel Tong",
+      "author_url": "https://chinese.stackexchange.com/users/23334/axel-tong",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "query": "What's the difference between classifiers and measure words?",
+      "relevant": [
+        "40175"
+      ],
+      "url": "https://chinese.stackexchange.com/questions/40174/whats-the-difference-between-classifiers-and-measure-words",
+      "author": "blackgreen",
+      "author_url": "https://chinese.stackexchange.com/users/12003/blackgreen",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "query": "Why does Mandarin Chinese have a smaller inventory of unique syllables?",
+      "relevant": [
+        "40590"
+      ],
+      "url": "https://chinese.stackexchange.com/questions/40574/why-does-mandarin-chinese-have-a-smaller-inventory-of-unique-syllables",
+      "author": "Puco4",
+      "author_url": "https://chinese.stackexchange.com/users/25265/puco4",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "query": "What is the difference between asking a question using 是不是 and 吗?",
+      "relevant": [
+        "34022"
+      ],
+      "url": "https://chinese.stackexchange.com/questions/34019/what-is-the-difference-between-asking-a-question-using-%e6%98%af%e4%b8%8d%e6%98%af-and-%e5%90%97",
+      "author": "user9506231",
+      "author_url": "https://chinese.stackexchange.com/users/21614/user9506231",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "query": "Does 「你的中文是在哪里学的？」mean \"How did you study Chinese?\" or \"Where did you study Chinese?\"",
+      "relevant": [
+        "40017"
+      ],
+      "url": "https://chinese.stackexchange.com/questions/40014/does-%e4%bd%a0%e7%9a%84%e4%b8%ad%e6%96%87%e6%98%af%e5%9c%a8%e5%93%aa%e9%87%8c%e5%ad%a6%e7%9a%84-mean-how-did-you-study-chinese-or-where-did-you-study-chin",
+      "author": "Kantura",
+      "author_url": "https://chinese.stackexchange.com/users/21462/kantura",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "query": "How did Middle Chinese \"hæwk\" evolve into Mandarin \"xué\"?",
+      "relevant": [
+        "40737"
+      ],
+      "url": "https://chinese.stackexchange.com/questions/40730/how-did-middle-chinese-h%c3%a6wk-evolve-into-mandarin-xu%c3%a9",
+      "author": "LittleWhole",
+      "author_url": "https://chinese.stackexchange.com/users/26145/littlewhole",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "query": "Why does 我是长头发 mean \"I have long hair\" and not \"I am long hair\"?",
+      "relevant": [
+        "42359"
+      ],
+      "url": "https://chinese.stackexchange.com/questions/42357/why-does-%e6%88%91%e6%98%af%e9%95%bf%e5%a4%b4%e5%8f%91-mean-i-have-long-hair-and-not-i-am-long-hair",
+      "author": "Becky 李蓓",
+      "author_url": "https://chinese.stackexchange.com/users/8099/becky-%e6%9d%8e%e8%93%93",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "query": "What does the notation 【方】 mean in a Chinese dictionary?",
+      "relevant": [
+        "32431"
+      ],
+      "url": "https://chinese.stackexchange.com/questions/32429/what-does-the-notation-%e6%96%b9-mean-in-a-chinese-dictionary",
+      "author": "Patrick Dark",
+      "author_url": "https://chinese.stackexchange.com/users/16406/patrick-dark",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "query": "What does 丫 mean? 丫是什么意思？",
+      "relevant": [
+        "33709"
+      ],
+      "url": "https://chinese.stackexchange.com/questions/33695/what-does-%e4%b8%ab-mean-%e4%b8%ab%e6%98%af%e4%bb%80%e4%b9%88%e6%84%8f%e6%80%9d",
+      "author": "米凯乐",
+      "author_url": "https://chinese.stackexchange.com/users/16117/%e7%b1%b3%e5%87%af%e4%b9%90",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "query": "Chinese words with non-Chinese letters / characters?",
+      "relevant": [
+        "36543"
+      ],
+      "url": "https://chinese.stackexchange.com/questions/33935/chinese-words-with-non-chinese-letters-characters",
+      "author": "Stumpy Joe Pete",
+      "author_url": "https://chinese.stackexchange.com/users/788/stumpy-joe-pete",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "query": "What is the difference between 王 and 皇?",
+      "relevant": [
+        "34751"
+      ],
+      "url": "https://chinese.stackexchange.com/questions/34750/what-is-the-difference-between-%e7%8e%8b-and-%e7%9a%87",
+      "author": "Flux",
+      "author_url": "https://chinese.stackexchange.com/users/20826/flux",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "query": "What is the origin of 甩锅 (\"to pass the buck\")?",
+      "relevant": [
+        "38716"
+      ],
+      "url": "https://chinese.stackexchange.com/questions/38713/what-is-the-origin-of-%e7%94%a9%e9%94%85-to-pass-the-buck",
+      "author": "Becky 李蓓",
+      "author_url": "https://chinese.stackexchange.com/users/8099/becky-%e6%9d%8e%e8%93%93",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "query": "Can 您 to be used in plural form?",
+      "relevant": [
+        "51548"
+      ],
+      "url": "https://chinese.stackexchange.com/questions/51546/can-%e6%82%a8-to-be-used-in-plural-form",
+      "author": "EmilyJ",
+      "author_url": "https://chinese.stackexchange.com/users/25980/emilyj",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "query": "Is “文化” borrowed from Japanese?",
+      "relevant": [
+        "55371"
+      ],
+      "url": "https://chinese.stackexchange.com/questions/55368/is-%e6%96%87%e5%8c%96-borrowed-from-japanese",
+      "author": "Paul Tanenbaum",
+      "author_url": "https://chinese.stackexchange.com/users/35732/paul-tanenbaum",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "query": "Is Cantonese Chinese? 【广东话属于中文吗】",
+      "relevant": [
+        "56530"
+      ],
+      "url": "https://chinese.stackexchange.com/questions/56518/is-cantonese-chinese-%e5%b9%bf%e4%b8%9c%e8%af%9d%e5%b1%9e%e4%ba%8e%e4%b8%ad%e6%96%87%e5%90%97",
+      "author": "河南宝宝",
+      "author_url": "https://chinese.stackexchange.com/users/25220/%e6%b2%b3%e5%8d%97%e5%ae%9d%e5%ae%9d",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "query": "How many distinct characters are there in a typical Chinese book?",
+      "relevant": [
+        "32949"
+      ],
+      "url": "https://chinese.stackexchange.com/questions/32831/how-many-distinct-characters-are-there-in-a-typical-chinese-book",
+      "author": "WillG",
+      "author_url": "https://chinese.stackexchange.com/users/21333/willg",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "query": "How to understand \"你怎么了？\"",
+      "relevant": [
+        "40305"
+      ],
+      "url": "https://chinese.stackexchange.com/questions/40304/how-to-understand-%e4%bd%a0%e6%80%8e%e4%b9%88%e4%ba%86",
+      "author": "Puco4",
+      "author_url": "https://chinese.stackexchange.com/users/25265/puco4",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "query": "Why say 少说两句 to break up a fight?",
+      "relevant": [
+        "40648"
+      ],
+      "url": "https://chinese.stackexchange.com/questions/40647/why-say-%e5%b0%91%e8%af%b4%e4%b8%a4%e5%8f%a5-to-break-up-a-fight",
+      "author": "Becky 李蓓",
+      "author_url": "https://chinese.stackexchange.com/users/8099/becky-%e6%9d%8e%e8%93%93",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "query": "How do I express \"I don’t envy you\" properly in Chinese?",
+      "relevant": [
+        "45438"
+      ],
+      "url": "https://chinese.stackexchange.com/questions/45437/how-do-i-express-i-don-t-envy-you-properly-in-chinese",
+      "author": "Administrator",
+      "author_url": "https://chinese.stackexchange.com/users/20623/administrator",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "query": "What does \"小\" mean in \"小炒牛肉\"?",
+      "relevant": [
+        "51249"
+      ],
+      "url": "https://chinese.stackexchange.com/questions/51248/what-does-%e5%b0%8f-mean-in-%e5%b0%8f%e7%82%92%e7%89%9b%e8%82%89",
+      "author": "Zuriel",
+      "author_url": "https://chinese.stackexchange.com/users/21202/zuriel",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "query": "Function of 开了 in 我开车开了半天了",
+      "relevant": [
+        "33976"
+      ],
+      "url": "https://chinese.stackexchange.com/questions/33973/function-of-%e5%bc%80%e4%ba%86-in-%e6%88%91%e5%bc%80%e8%bd%a6%e5%bc%80%e4%ba%86%e5%8d%8a%e5%a4%a9%e4%ba%86",
+      "author": "brainkz",
+      "author_url": "https://chinese.stackexchange.com/users/18718/brainkz",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "query": "Why did my Chinese teacher describe Donald Trump as 口吐莲花?",
+      "relevant": [
+        "40263"
+      ],
+      "url": "https://chinese.stackexchange.com/questions/40262/why-did-my-chinese-teacher-describe-donald-trump-as-%e5%8f%a3%e5%90%90%e8%8e%b2%e8%8a%b1",
+      "author": "Becky 李蓓",
+      "author_url": "https://chinese.stackexchange.com/users/8099/becky-%e6%9d%8e%e8%93%93",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "query": "The meaning of 感到鸭力",
+      "relevant": [
+        "47918"
+      ],
+      "url": "https://chinese.stackexchange.com/questions/47916/the-meaning-of-%e6%84%9f%e5%88%b0%e9%b8%ad%e5%8a%9b",
+      "author": "mpasko256",
+      "author_url": "https://chinese.stackexchange.com/users/28938/mpasko256",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "query": "Where did the “obedient” sense of 乖 come from?",
+      "relevant": [
+        "52692"
+      ],
+      "url": "https://chinese.stackexchange.com/questions/52690/where-did-the-obedient-sense-of-%e4%b9%96-come-from",
+      "author": "tuo",
+      "author_url": "https://chinese.stackexchange.com/users/28044/tuo",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "query": "Why is 不 instead of 没 used to negate an action in the past in 过去三天为什么你不回我的电话?",
+      "relevant": [
+        "58669"
+      ],
+      "url": "https://chinese.stackexchange.com/questions/58668/why-is-%e4%b8%8d-instead-of-%e6%b2%a1-used-to-negate-an-action-in-the-past-in-%e8%bf%87%e5%8e%bb%e4%b8%89%e5%a4%a9%e4%b8%ba%e4%bb%80%e4%b9%88%e4%bd%a0%e4%b8%8d%e5%9b%9e%e6%88%91%e7%9a%84%e7%94%b5%e8%af%9d",
+      "author": "Forgotmypassword",
+      "author_url": "https://chinese.stackexchange.com/users/32124/forgotmypassword",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "query": "What is the use of 色 in color names?",
+      "relevant": [
+        "32694"
+      ],
+      "url": "https://chinese.stackexchange.com/questions/32692/what-is-the-use-of-%e8%89%b2-in-color-names",
+      "author": "MrVocabulary",
+      "author_url": "https://chinese.stackexchange.com/users/15458/mrvocabulary",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "query": "What 蛋 is referring to in \"完蛋了\"",
+      "relevant": [
+        "33219"
+      ],
+      "url": "https://chinese.stackexchange.com/questions/33218/what-%e8%9b%8b-is-referring-to-in-%e5%ae%8c%e8%9b%8b%e4%ba%86",
+      "author": "Tang Ho",
+      "author_url": "https://chinese.stackexchange.com/users/13882/tang-ho",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "query": "What does it mean to end a sentence in 没?",
+      "relevant": [
+        "33284"
+      ],
+      "url": "https://chinese.stackexchange.com/questions/33283/what-does-it-mean-to-end-a-sentence-in-%e6%b2%a1",
+      "author": "Josh Wyss",
+      "author_url": "https://chinese.stackexchange.com/users/16080/josh-wyss",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "query": "What's the difference between 谢谢 vs 感谢 vs 跪谢 vs 多谢?",
+      "relevant": [
+        "33323"
+      ],
+      "url": "https://chinese.stackexchange.com/questions/33321/whats-the-difference-between-%e8%b0%a2%e8%b0%a2-vs-%e6%84%9f%e8%b0%a2-vs-%e8%b7%aa%e8%b0%a2-vs-%e5%a4%9a%e8%b0%a2",
+      "author": "Why什么",
+      "author_url": "https://chinese.stackexchange.com/users/21616/why%e4%bb%80%e4%b9%88",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "query": "Why is \"weight\" = 体重 and why is \"height\" = 身高?",
+      "relevant": [
+        "33553"
+      ],
+      "url": "https://chinese.stackexchange.com/questions/33552/why-is-weight-%e4%bd%93%e9%87%8d-and-why-is-height-%e8%ba%ab%e9%ab%98",
+      "author": "Agnes",
+      "author_url": "https://chinese.stackexchange.com/users/18792/agnes",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "query": "Why is it 出差去 and not 去出差?",
+      "relevant": [
+        "34247"
+      ],
+      "url": "https://chinese.stackexchange.com/questions/34239/why-is-it-%e5%87%ba%e5%b7%ae%e5%8e%bb-and-not-%e5%8e%bb%e5%87%ba%e5%b7%ae",
+      "author": "Agnes",
+      "author_url": "https://chinese.stackexchange.com/users/18792/agnes",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "query": "Is 邏輯 a phono-semantic matching of the English word logic?",
+      "relevant": [
+        "35315"
+      ],
+      "url": "https://chinese.stackexchange.com/questions/35213/is-%e9%82%8f%e8%bc%af-a-phono-semantic-matching-of-the-english-word-logic",
+      "author": "wang_xiao_ming",
+      "author_url": "https://chinese.stackexchange.com/users/12846/wang-xiao-ming",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "query": "What examples highlight the distinction between 产生 and 生产, both meaning \"to produce\"?",
+      "relevant": [
+        "36277"
+      ],
+      "url": "https://chinese.stackexchange.com/questions/36276/what-examples-highlight-the-distinction-between-%e4%ba%a7%e7%94%9f-and-%e7%94%9f%e4%ba%a7-both-meaning-to-prod",
+      "author": "Becky 李蓓",
+      "author_url": "https://chinese.stackexchange.com/users/8099/becky-%e6%9d%8e%e8%93%93",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "query": "Why e is pronounced differently in de (的, 地) and ye (也,夜)?",
+      "relevant": [
+        "36829"
+      ],
+      "url": "https://chinese.stackexchange.com/questions/36828/why-e-is-pronounced-differently-in-de-%e7%9a%84-%e5%9c%b0-and-ye-%e4%b9%9f-%e5%a4%9c",
+      "author": "Truong Ha",
+      "author_url": "https://chinese.stackexchange.com/users/23604/truong-ha",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "query": "How is \"⿰甴曱 ⿰曱甴\" read?",
+      "relevant": [
+        "38446"
+      ],
+      "url": "https://chinese.stackexchange.com/questions/38442/how-is-%e7%94%b4%e6%9b%b1-%e6%9b%b1%e7%94%b4-read",
+      "author": "Mou某",
+      "author_url": "https://chinese.stackexchange.com/users/4136/mou%e6%9f%90",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "query": "Why would this insect pest poster in Taiwan have phonetic characters (Zhuyin) on every Chinese character?",
+      "relevant": [
+        "38911"
+      ],
+      "url": "https://chinese.stackexchange.com/questions/38910/why-would-this-insect-pest-poster-in-taiwan-have-phonetic-characters-zhuyin-on",
+      "author": "user18487",
+      "author_url": null,
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "query": "Why is the Internet saying 雪花飘飘 北风萧萧 all of a sudden? Is this the Chinese equivalent of Rickrolling?",
+      "relevant": [
+        "39627"
+      ],
+      "url": "https://chinese.stackexchange.com/questions/39626/why-is-the-internet-saying-%e9%9b%aa%e8%8a%b1%e9%a3%98%e9%a3%98-%e5%8c%97%e9%a3%8e%e8%90%a7%e8%90%a7-all-of-a-sudden-is-this-the-chinese-equiva",
+      "author": "Becky 李蓓",
+      "author_url": "https://chinese.stackexchange.com/users/8099/becky-%e6%9d%8e%e8%93%93",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "query": "What is 吗 doing in 你有什么事吗？",
+      "relevant": [
+        "39801"
+      ],
+      "url": "https://chinese.stackexchange.com/questions/39800/what-is-%e5%90%97-doing-in-%e4%bd%a0%e6%9c%89%e4%bb%80%e4%b9%88%e4%ba%8b%e5%90%97",
+      "author": "Puco4",
+      "author_url": "https://chinese.stackexchange.com/users/25265/puco4",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "query": "Did the ancients really think mangoes were garlic like?",
+      "relevant": [
+        "42474"
+      ],
+      "url": "https://chinese.stackexchange.com/questions/42473/did-the-ancients-really-think-mangoes-were-garlic-like",
+      "author": "Mou某",
+      "author_url": "https://chinese.stackexchange.com/users/4136/mou%e6%9f%90",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "query": "What does 高高矮矮 mean?",
+      "relevant": [
+        "45209"
+      ],
+      "url": "https://chinese.stackexchange.com/questions/45206/what-does-%e9%ab%98%e9%ab%98%e7%9f%ae%e7%9f%ae-mean",
+      "author": "Ludi",
+      "author_url": "https://chinese.stackexchange.com/users/11365/ludi",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "query": "Wo de ming zi SHI vs Wo de ming zi JIAO",
+      "relevant": [
+        "48171"
+      ],
+      "url": "https://chinese.stackexchange.com/questions/48170/wo-de-ming-zi-shi-vs-wo-de-ming-zi-jiao",
+      "author": "John V",
+      "author_url": "https://chinese.stackexchange.com/users/15781/john-v",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "query": "How long will it take when people say 马上?",
+      "relevant": [
+        "48197"
+      ],
+      "url": "https://chinese.stackexchange.com/questions/48196/how-long-will-it-take-when-people-say-%e9%a9%ac%e4%b8%8a",
+      "author": "Dikey",
+      "author_url": "https://chinese.stackexchange.com/users/28980/dikey",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "query": "Does 兩點九 mean 2:09 or 2:45?",
+      "relevant": [
+        "50241"
+      ],
+      "url": "https://chinese.stackexchange.com/questions/50240/does-%e5%85%a9%e9%bb%9e%e4%b9%9d-mean-209-or-245",
+      "author": "Zuriel",
+      "author_url": "https://chinese.stackexchange.com/users/21202/zuriel",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "query": "Why is 吏 (lì) pronounced differently to 史 (shǐ) and 使 (shǐ)?",
+      "relevant": [
+        "52648"
+      ],
+      "url": "https://chinese.stackexchange.com/questions/52645/why-is-%e5%90%8f-l%c3%ac-pronounced-differently-to-%e5%8f%b2-sh%c7%90-and-%e4%bd%bf-sh%c7%90",
+      "author": "Becky 李蓓",
+      "author_url": "https://chinese.stackexchange.com/users/8099/becky-%e6%9d%8e%e8%93%93",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "query": "What does 管 mean as in \"他管我借钱.\"?",
+      "relevant": [
+        "32787"
+      ],
+      "url": "https://chinese.stackexchange.com/questions/32786/what-does-%e7%ae%a1-mean-as-in-%e4%bb%96%e7%ae%a1%e6%88%91%e5%80%9f%e9%92%b1",
+      "author": "Administrator",
+      "author_url": "https://chinese.stackexchange.com/users/20623/administrator",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "query": "Difference between 小吃 and 零食",
+      "relevant": [
+        "33129"
+      ],
+      "url": "https://chinese.stackexchange.com/questions/33127/difference-between-%e5%b0%8f%e5%90%83-and-%e9%9b%b6%e9%a3%9f",
+      "author": "user20590",
+      "author_url": "https://chinese.stackexchange.com/users/20590/user20590",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "query": "What is the difference between 主菜 and 主食?",
+      "relevant": [
+        "33148"
+      ],
+      "url": "https://chinese.stackexchange.com/questions/33147/what-is-the-difference-between-%e4%b8%bb%e8%8f%9c-and-%e4%b8%bb%e9%a3%9f",
+      "author": "BLoby Blob",
+      "author_url": "https://chinese.stackexchange.com/users/21530/bloby-blob",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "query": "How should you start a letter in Chinese?",
+      "relevant": [
+        "33432"
+      ],
+      "url": "https://chinese.stackexchange.com/questions/33415/how-should-you-start-a-letter-in-chinese",
+      "author": "mbjb",
+      "author_url": "https://chinese.stackexchange.com/users/21649/mbjb",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "query": "Do Chinese people not use \"和\"?",
+      "relevant": [
+        "33575"
+      ],
+      "url": "https://chinese.stackexchange.com/questions/33531/do-chinese-people-not-use-%e5%92%8c",
+      "author": "米凯乐",
+      "author_url": "https://chinese.stackexchange.com/users/16117/%e7%b1%b3%e5%87%af%e4%b9%90",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "query": "Using 反切 to determine readings of characters in modern varieties of Chinese",
+      "relevant": [
+        "33988"
+      ],
+      "url": "https://chinese.stackexchange.com/questions/33534/using-%e5%8f%8d%e5%88%87-to-determine-readings-of-characters-in-modern-varieties-of-chinese",
+      "author": "wang_xiao_ming",
+      "author_url": "https://chinese.stackexchange.com/users/12846/wang-xiao-ming",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

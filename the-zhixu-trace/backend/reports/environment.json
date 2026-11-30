@@ -1,0 +1,106 @@
+{
+  "checked_at": "2026-11-27T13:53:01.180490+00:00",
+  "status": "ok",
+  "runtime": {
+    "python": "3.13.18",
+    "platform": "linux",
+    "architecture": "x86_64",
+    "executable": "/opt/venv/bin/python",
+    "virtual_environment": "/opt/venv",
+    "isolated": true
+  },
+  "direct_dependency_count": 17,
+  "verified_dependency_count": 17,
+  "installed_distributions": 59,
+  "pip_check": {
+    "exit_code": 0,
+    "output": "No broken requirements found."
+  },
+  "packages": [
+    {
+      "name": "fastapi",
+      "version": "0.165.0",
+      "status": "ok"
+    },
+    {
+      "name": "uvicorn",
+      "version": "0.54.0",
+      "status": "ok"
+    },
+    {
+      "name": "pydantic",
+      "version": "2.14.4",
+      "status": "ok"
+    },
+    {
+      "name": "pydantic-settings",
+      "version": "2.16.3",
+      "status": "ok"
+    },
+    {
+      "name": "SQLAlchemy",
+      "version": "2.1.9",
+      "status": "ok"
+    },
+    {
+      "name": "alembic",
+      "version": "1.20.1",
+      "status": "ok"
+    },
+    {
+      "name": "psycopg",
+      "version": "3.3.9",
+      "status": "ok"
+    },
+    {
+      "name": "pgvector",
+      "version": "0.5.1",
+      "status": "ok"
+    },
+    {
+      "name": "celery",
+      "version": "5.7.0",
+      "status": "ok"
+    },
+    {
+      "name": "redis",
+      "version": "8.2.0",
+      "status": "ok"
+    },
+    {
+      "name": "pypdf",
+      "version": "6.21.4",
+      "status": "ok"
+    },
+    {
+      "name": "jieba",
+      "version": "0.42.1",
+      "status": "ok"
+    },
+    {
+      "name": "python-multipart",
+      "version": "0.0.34",
+      "status": "ok"
+    },
+    {
+      "name": "httpx",
+      "version": "0.29.0",
+      "status": "ok"
+    },
+    {
+      "name": "argon2-cffi",
+      "version": "25.1.0",
+      "status": "ok"
+    },
+    {
+      "name": "pytest",
+      "version": "9.2.0",
+      "status": "ok"
+    },
+    {
+      "name": "pytest-asyncio",
+      "version": "1.5.0",
+      "status": "ok"
+    }
+  ]
+}
